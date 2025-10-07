@@ -1,4 +1,4 @@
-# Week 3 – Serverless URL Shortener (AWS Lambda + API Gateway + DynamoDB)
+# Serverless URL Shortener (AWS Lambda + API Gateway + DynamoDB)
 
 ## Quickstart
 
@@ -16,8 +16,8 @@ This archive includes:
 ```
 url-shortener/
 ├─ lambda/
-│  └─ lambda_handler.py           # from the starter kit you downloaded earlier
-└─ terraform/                     # unzip the modular Terraform here
+│  └─ lambda_handler.py           
+└─ terraform/                     
    ├─ provider.tf
    ├─ variables.tf
    ├─ dynamodb.tf
